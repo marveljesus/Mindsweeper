@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MindSweeper"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:layout_marginBottom="48dp"/>
+
+    <TextView
+        android:id="@+id/tvStats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Games: 0 | Wins: 0"
+        android:textSize="14sp"
+        android:textColor="@color/secondary"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnBeginner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Beginner (9×9, 10 mines)"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:backgroundTint="@color/primary"/>
+
+    <Button
+        android:id="@+id/btnIntermediate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Intermediate (16×16, 40 mines)"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:backgroundTint="@color/primary"/>
+
+    <Button
+        android:id="@+id/btnExpert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Expert (16×30, 99 mines)"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:backgroundTint="@color/primary"/>
+
+    <Button
+        android:id="@+id/btnCustom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Custom Game"
+        android:textSize="16sp"
+        android:layout_marginBottom="32dp"
+        android:padding="12dp"
+        android:backgroundTint="@color/secondary"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <Button
+            android:id="@+id/btnStats"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Statistics"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Settings"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnTimeTrial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏱ Time Trial Mode"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="@color/accent"/>
+
+</LinearLayout>
